@@ -1,0 +1,11 @@
+body { font-family: 'Inter', system-ui, sans-serif; background-color: #F8FAFC; color: #0F172A; }
+    .nav-item.active { background-color: rgba(20, 184, 166, 0.16); color: #5EEAD4; border-left: 3px solid #14B8A6; }
+    .nav-item { border-left: 3px solid transparent; transition: all 0.15s ease; }
+    .card-shadow { box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04); }
+    .step-pill.active { background-color: #0D9488; color: #FFFFFF; }
+    .step-pill.done { background-color: #CCFBF1; color: #0F766E; }
+    video, canvas.preview-canvas { background: #0B1D36; }
+    @media print {
+      aside, header, .no-print { display: none !important; }
+      main { padding: 0 !important; }
+    }
